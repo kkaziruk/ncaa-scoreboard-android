@@ -1,8 +1,8 @@
-![NCAA scoreboard: offline-first college basketball scores for Android](docs/header.png)
+![NCAA scoreboard: basketball scores that work offline](docs/header.png)
 
 # NCAA Scoreboard
 
-An offline-first Android app for live college basketball scores. The connection can drop at any moment and the screen still shows the last known state. Pick a date, switch between the men's and women's games, and see live, final and upcoming scores.
+This is my Android app for college basketball scores. You pick a date, switch between the men's and women's games, and it still works when your connection drops.
 
 Android coursework at the University of Notre Dame, 2026.
 
