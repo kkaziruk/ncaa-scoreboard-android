@@ -1,4 +1,4 @@
-![NCAA scoreboard: basketball scores on Android that survive a lost connection](docs/header.png)
+![NCAA scoreboard: offline-first college basketball scores for Android](docs/header.png)
 
 # NCAA Scoreboard
 
