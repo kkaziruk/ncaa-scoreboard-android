@@ -1,3 +1,5 @@
+![NCAA scoreboard: basketball scores on Android that survive a lost connection](docs/header.png)
+
 # NCAA Scoreboard
 
 An Android app for college basketball scores that keeps working without a connection. Pick a date, switch between the men's and women's games, and see live, final and upcoming scores.
